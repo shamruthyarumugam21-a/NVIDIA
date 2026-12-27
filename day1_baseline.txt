@@ -1,0 +1,29 @@
+Day 1 – Baseline Assessment
+
+NVIDIA Challenge 3 – AI / Technology Student Programs
+
+1. Python Skills
+
+- Familiar with Python variables and data types.
+- Practising conditional statements.
+- Learning loops and basic programming concepts.
+
+2. Logical Thinking
+
+- Practising problem-solving questions.
+- Learning to develop solutions using conditions and loops.
+
+3. Data Literacy
+
+- Understanding rows and columns in datasets.
+- Learning basic data types and data representation.
+
+4. Learning Goals
+
+- Improve Python programming skills.
+- Strengthen logical thinking.
+- Develop basic data-handling knowledge.
+
+5. Reflection
+
+This baseline assessment helps identify my current programming knowledge and the areas that need improvement.

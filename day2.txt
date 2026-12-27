@@ -1,0 +1,36 @@
+NVIDIA Challenge 3
+
+Day 2 – Development Environment Setup
+
+Objective
+
+To install and verify the software tools required for Python programming and version control.
+
+1. Python
+
+- Tool: Python
+- Purpose: Writing and executing Python programs.
+- Verification command: python --version
+- Installation status: [Update after verification]
+
+2. Jupyter Notebook
+
+- Tool: Jupyter Notebook
+- Purpose: Writing and executing Python code in an interactive notebook.
+- Verification command: jupyter --version
+- Installation status: [Update after verification]
+
+3. Git
+
+- Tool: Git
+- Purpose: Tracking code changes and managing project versions.
+- Verification command: git --version
+- Installation status: [Update after verification]
+
+4. Learning Outcome
+
+Learned about the development tools required for Python programming, interactive coding and version control.
+
+5. Evidence
+
+Screenshots of the installed software and successful version verification will be attached.

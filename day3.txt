@@ -1,0 +1,32 @@
+NVIDIA Challenge 3
+
+Day 3 – Variables, Data Types and Input/Output
+
+1. Variables
+
+student_name = "Student"
+age = 18
+mark = 85.5
+is_present = True
+
+print("Student Name:", student_name)
+print("Age:", age)
+print("Mark:", mark)
+print("Present:", is_present)
+
+2. Data Types
+
+print("\nData Types:")
+print(type(student_name))
+print(type(age))
+print(type(mark))
+print(type(is_present))
+
+3. Input and Output
+
+name = input("\nEnter your name: ")
+user_age = int(input("Enter your age: "))
+
+print("\nHello", name)
+print("Your age is", user_age)
+print("Next year your age will be", user_age + 1)
